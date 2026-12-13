@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Осознанный просмотр коротких видео — памятка</title>
+<style>
+:root{--aqua:#79d3dd;--deep:#151927;--card:#20283b;--sub:#b8c2d3;--bg:#111522}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:#f5f7fc;font-family:Arial,Helvetica,sans-serif;line-height:1.55}
+.wrap{width:min(900px,calc(100% - 32px));margin:28px auto 50px}
+.hero{background:var(--deep);border-radius:16px;padding:32px 28px}
+.eyebrow{color:var(--aqua);font-weight:800;font-size:12px;letter-spacing:1.3px}
+.headline{font-size:clamp(30px,6vw,48px);font-weight:850;line-height:1.12;margin-top:32px}
+.accent{width:85px;height:5px;background:var(--aqua);margin:22px 0}
+.sub{color:var(--sub);font-size:15px;line-height:1.7}
+.pills{display:flex;gap:9px;flex-wrap:wrap;margin-top:24px}
+.pill{border:1px solid #ffffff35;border-radius:6px;padding:8px 12px;font-size:12px}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:17px 0 12px;position:sticky;top:0;background:var(--bg);z-index:5}
+.tabs button{white-space:nowrap;border:1px solid #455066;border-radius:7px;padding:11px 14px;background:transparent;color:#f5f7fc;cursor:pointer}
+.tabs button.active{background:#304653;color:var(--aqua);border-color:var(--aqua)}
+.page{display:none;flex-direction:column;gap:15px;animation:appear .2s ease}
+.page.active{display:flex}
+@keyframes appear{from{opacity:.3;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+.panel{background:var(--card);border-radius:18px;padding:22px;color:#f5f7fc}
+.heading{font-size:25px;font-weight:850;line-height:1.25}
+.line{height:3px;width:55px;background:var(--aqua);margin-top:13px}
+.num{color:var(--aqua);font-size:22px;font-weight:850}
+.item{display:grid;grid-template-columns:38px 1fr;gap:10px;padding:14px 0;border-bottom:1px solid #ffffff19}
+.item:last-child{border:0}
+.btn{background:var(--aqua);color:#151927;font-weight:750;padding:12px 16px;border:0;border-radius:8px;cursor:pointer}
+.outline{border:1px solid #718096;color:#f5f7fc;background:transparent;padding:11px 13px;border-radius:8px;cursor:pointer}
+.tip{background:#303a50;padding:14px;border-radius:10px;color:#e8edf5}
+.expand{width:100%;text-align:left;border:1px solid #536075;border-radius:10px;padding:14px;background:transparent;color:#f5f7fc;cursor:pointer;margin-top:8px}
+.expand-content{display:none;color:#c5cfdd;font-size:14px;padding:12px 3px 2px;line-height:1.6}
+.expand.open .expand-content{display:block}
+.arrow{float:right;color:var(--aqua)}
+.bar{height:7px;background:#ffffff25;border-radius:20px;overflow:hidden}
+.bar div{height:100%;background:var(--aqua);transition:width .3s}
+.option{width:100%;text-align:left;border:1px solid #536075;border-radius:9px;padding:12px;font-size:14px;color:#f5f7fc;background:transparent;cursor:pointer}
+.option:focus,.outline:focus,.btn:focus,.tabs button:focus{outline:2px solid var(--aqua);outline-offset:3px}
+.footer{text-align:center}
+input{accent-color:var(--aqua);width:18px;height:18px}
+@media(max-width:600px){.wrap{width:calc(100% - 20px);margin-top:10px}.hero{padding:24px 19px}.panel{padding:17px}.heading{font-size:22px}.tabs button{padding:9px 11px}}
+</style>
+</head>
+<body>
+<main class="wrap">
+<header class="hero">
+ <div class="eyebrow">ИНФОРМАЦИОННЫЙ СПРАВОЧНИК · 2026</div>
+ <div class="headline">Осознанный просмотр коротких видео</div>
+ <div class="accent"></div>
+ <p class="sub">Практический инструмент, который помогает подросткам сохранять концентрацию, контролировать время просмотра и не отвлекаться от важных дел.</p>
+ <div class="pills"><span class="pill">Памятка для подростков</span><span class="pill">Практические советы</span></div>
+</header>
+
+<nav class="tabs" aria-label="Разделы сайта">
+ <button class="active" data-page="about">О продукте</button>
+ <button data-page="recommend">Рекомендации</button>
+ <button data-page="study">Учёба</button>
+ <button data-page="habits">Привычки</button>
+ <button data-page="practice">Практика</button>
+</nav>
+
+<section id="about" class="page active">
+ <div class="panel">
+  <div class="heading">Что представляет собой продукт?</div>
+  <p class="sub" style="margin-top:20px">Это сайт-памятка с простыми советами, которые помогают контролировать просмотр коротких видео и не отвлекаться от важных дел.</p>
+  <div style="margin-top:20px">
+   <div class="item"><div class="num">01</div><div><b>Полезные рекомендации</b><p class="sub">Как делать перерывы и управлять временем просмотра.</p></div></div>
+   <div class="item"><div class="num">02</div><div><b>Советы для учёбы</b><p class="sub">Как уменьшить отвлечения и сосредоточиться на задаче.</p></div></div>
+   <div class="item"><div class="num">03</div><div><b>Осознанные привычки</b><p class="sub">Как замечать свои цифровые привычки и сохранять баланс.</p></div></div>
+  </div>
+ </div>
+ <div class="panel">
+  <div class="eyebrow">АКТУАЛЬНОСТЬ ПРОБЛЕМЫ</div>
+  <div class="heading" style="margin-top:12px">Почему важно следить за временем просмотра?</div>
+  <p class="sub">Короткие видео быстро сменяют друг друга, а автоматическое воспроизведение и рекомендации могут побуждать продолжать просмотр. Из-за частых отвлечений становится сложнее организовать учебное время.</p>
+ </div>
+ <div class="panel"><div class="heading">Как пользоваться справочником?</div><p class="sub">Выбирай нужный раздел в меню. Изучай рекомендации, раскрывай карточки и выполняй практические задания.</p><div class="tip"><b>Главная идея:</b> не нужно полностью отказываться от коротких видео. Нужно научиться самостоятельно управлять временем и вниманием.</div></div>
+</section>
+
+<section id="recommend" class="page">
+ <div><div class="heading">01. Полезные рекомендации</div><div class="line"></div><p class="sub">Правила, которые помогут контролировать просмотр коротких видео.</p></div>
+ <div class="panel">
+  <div class="item"><div class="num">01</div><div><b>Установи временные ограничения</b><p class="sub">Определи заранее, сколько времени ты готов уделить просмотру.</p></div></div>
+  <div class="item"><div class="num">02</div><div><b>Не листай ленту бесконечно</b><p class="sub">Останавливайся после выбранного количества времени или роликов.</p></div></div>
+  <div class="item"><div class="num">03</div><div><b>Делай перерывы</b><p class="sub">Чередуй просмотр видео с прогулками, движением и другими занятиями.</p></div></div>
+  <div class="item"><div class="num">04</div><div><b>Выбирай полезный контент</b><p class="sub">Подписывайся на каналы, которые помогают узнавать новое и развиваться.</p></div></div>
+  <div class="item"><div class="num">05</div><div><b>Следи за самочувствием</b><p class="sub">Обращай внимание на усталость глаз, утомление и желание постоянно проверять телефон.</p></div></div>
+ </div>
+ <div class="panel">
+  <div class="heading">Сколько времени ты проводишь за просмотром?</div><p class="sub">Выбери свой примерный ежедневный показатель.</p>
+  <div id="screen-options" style="display:grid;gap:9px;margin-top:15px">
+   <button class="option">Менее 30 минут</button><button class="option">30–60 минут</button><button class="option">1–2 часа</button><button class="option">Более 2 часов</button>
+  </div>
+  <div id="screen-result" class="tip" style="margin-top:13px" aria-live="polite">Выбери ответ, чтобы получить рекомендацию.</div>
+ </div>
+</section>
+
+<section id="study" class="page">
+ <div><div class="heading">02. Советы для учёбы</div><div class="line"></div><p class="sub">Как уменьшить отвлечения и научиться сосредотачиваться на школьных заданиях.</p></div>
+ <div class="panel">
+  <div class="item"><div class="num">01</div><div><b>Подготовь рабочее место</b><p class="sub">Убери всё лишнее со стола, оставь только необходимые учебные материалы.</p></div></div>
+  <div class="item"><div class="num">02</div><div><b>Убери смартфон</b><p class="sub">Положи телефон подальше и отключи ненужные уведомления.</p></div></div>
+  <div class="item"><div class="num">03</div><div><b>Выполняй одну задачу за раз</b><p class="sub">Не переключайся постоянно между домашним заданием и социальными сетями.</p></div></div>
+  <div class="item"><div class="num">04</div><div><b>Разделяй большие задания</b><p class="sub">Разбей сложную работу на несколько небольших этапов.</p></div></div>
+  <div class="item"><div class="num">05</div><div><b>Планируй отдых</b><p class="sub">После сосредоточенной работы делай небольшую паузу без просмотра ленты.</p></div></div>
+ </div>
+ <div class="panel">
+  <div class="heading">Алгоритм возвращения внимания</div><p class="sub">Если отвлёкся во время учёбы, попробуй выполнить следующие действия.</p>
+  <div style="display:grid;gap:10px;margin-top:15px">
+   <div class="tip"><b>Шаг 1.</b> Закрой приложение с видео.</div><div class="tip"><b>Шаг 2.</b> Отложи смартфон.</div><div class="tip"><b>Шаг 3.</b> Вспомни, какое задание выполнял.</div><div class="tip"><b>Шаг 4.</b> Начни с самого простого следующего действия.</div>
+  </div>
+ </div>
+</section>
+
+<section id="habits" class="page">
+ <div><div class="heading">03. Осознанные привычки</div><div class="line"></div><p class="sub">Формируй здоровое отношение к смартфону постепенно.</p></div>
+ <div class="panel">
+  <div class="heading">Какие привычки стоит развивать?</div>
+  <div style="display:grid;gap:10px;margin-top:15px">
+   <div class="tip"><b>Чтение</b><p class="sub">Уделяй время книгам и длинным текстам.</p></div>
+   <div class="tip"><b>Активный отдых</b><p class="sub">Занимайся спортом и больше двигайся.</p></div>
+   <div class="tip"><b>Режим сна</b><p class="sub">Старайся ложиться спать в одно и то же время и убирай телефон перед сном.</p></div>
+   <div class="tip"><b>Увлечения</b><p class="sub">Найди занятие, которое не требует постоянного использования экрана.</p></div>
+   <div class="tip"><b>Живое общение</b><p class="sub">Проводите время с друзьями и близкими без смартфонов.</p></div>
+  </div>
+ </div>
+ <div class="panel">
+  <div class="heading">Полезно или мешает?</div><p class="sub">Нажимай на утверждения, чтобы увидеть объяснение.</p>
+  <div id="habit-list" style="margin-top:12px">
+   <button class="expand"><b>Проверять телефон каждые пять минут</b><span class="arrow">＋</span><div class="expand-content">Мешает: частые проверки прерывают работу и заставляют снова переключать внимание.</div></button>
+   <button class="expand"><b>Отключать лишние уведомления</b><span class="arrow">＋</span><div class="expand-content">Полезно: меньше неожиданных оповещений — меньше поводов отвлекаться.</div></button>
+   <button class="expand"><b>Смотреть видео перед сном до поздней ночи</b><span class="arrow">＋</span><div class="expand-content">Мешает: использование телефона перед сном может отнимать время, необходимое для отдыха.</div></button>
+   <button class="expand"><b>Чередовать экранный отдых с прогулками</b><span class="arrow">＋</span><div class="expand-content">Полезно: помогает разнообразить занятия и отдохнуть от экрана.</div></button>
+  </div>
+ </div>
+</section>
+
+<section id="practice" class="page">
+ <div><div class="heading">04. Практическая памятка</div><div class="line"></div><p class="sub">Применяй рекомендации в повседневной жизни.</p></div>
+ <div class="panel">
+  <div class="heading">Мой чек-лист на день</div><p class="sub">Отмечай выполненные действия.</p>
+  <div id="daily-check" style="display:grid;gap:13px;margin-top:16px">
+   <label style="display:flex;gap:10px;align-items:flex-start"><input type="checkbox">Я контролировал время просмотра коротких видео.</label>
+   <label style="display:flex;gap:10px;align-items:flex-start"><input type="checkbox">Я не отвлекался на телефон во время учёбы.</label>
+   <label style="display:flex;gap:10px;align-items:flex-start"><input type="checkbox">Я сделал перерыв без экрана.</label>
+   <label style="display:flex;gap:10px;align-items:flex-start"><input type="checkbox">Я уделил время чтению, спорту или хобби.</label>
+   <label style="display:flex;gap:10px;align-items:flex-start"><input type="checkbox">Я не смотрел видео непосредственно перед сном.</label>
+  </div>
+  <div style="display:flex;justify-content:space-between;font-size:13px;margin-top:20px"><b>Выполнено</b><span id="check-count">0 из 5</span></div><div class="bar" style="margin-top:9px"><div id="check-bar" style="width:0%"></div></div>
+ </div>
+ <div class="panel" style="text-align:center">
+  <div class="eyebrow">ТРЕНИРОВКА КОНЦЕНТРАЦИИ</div><div class="heading" style="margin-top:10px">Таймер сосредоточенной работы</div><p class="sub">Выбери время, убери телефон и займись одним делом.</p>
+  <div style="display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-top:16px"><button class="outline duration" data-time="10">10 минут</button><button class="outline duration" data-time="20">20 минут</button><button class="outline duration" data-time="25">25 минут</button></div>
+  <div id="clock" style="font-size:54px;font-weight:850;color:var(--aqua);margin:20px 0;font-variant-numeric:tabular-nums">20:00</div>
+  <div id="timer-status" class="sub" style="margin-bottom:15px">Готов начать?</div><div class="bar" style="margin-bottom:16px"><div id="timer-bar" style="width:0%"></div></div>
+  <div style="display:flex;gap:9px"><button id="timer-toggle" class="btn" style="flex:1">Начать</button><button id="timer-reset" class="outline">Сбросить</button></div>
+ </div>
+ <div class="panel">
+  <div class="heading">Проверь свои знания</div><p class="sub">Что лучше сделать, если во время домашнего задания захотелось открыть короткие видео?</p>
+  <div id="mini-quiz" style="display:grid;gap:9px;margin-top:15px">
+   <button class="option">Сразу открыть приложение</button><button class="option">Отложить телефон и закончить задание</button><button class="option">Смотреть видео одновременно с учёбой</button>
+  </div>
+  <div id="quiz-feedback" class="sub" style="margin-top:13px" aria-live="polite">Выбери один вариант ответа.</div>
+ </div>
+</section>
+
+<footer class="panel footer">
+ <div class="eyebrow">АВТОРЫ ПРОЕКТА</div>
+ <div style="font-size:23px;font-weight:850;margin-top:12px">Токарев Владислав<br>Титовец Александр</div>
+ <p class="sub">Сайт-памятка для осознанного просмотра коротких видео и сохранения концентрации внимания подростков.</p>
+ <div class="accent" style="margin:18px auto"></div>
+ <p>Управляй временем. Сохраняй внимание. Выбирай осознанно.</p>
+</footer>
+</main>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+$$('.tabs button').forEach(b=>b.addEventListener('click',()=>{$$('.tabs button').forEach(x=>x.classList.toggle('active',x===b));$$('.page').forEach(p=>p.classList.toggle('active',p.id===b.dataset.page));window.scrollTo({top:0,behavior:'smooth'});}));
+const screenAdvice=['Хорошая отправная точка. Продолжай следить за тем, чтобы просмотр не мешал другим занятиям.','Попробуй заранее выделять время для просмотра и делать перерывы.','Подумай, какие занятия можно чередовать с просмотром. Проверь, не страдают ли сон и учёба.','Попробуй постепенно сократить время просмотра и убрать автоматическое открытие ленты.'];
+$('#screen-options').querySelectorAll('button').forEach((b,i)=>b.onclick=()=>{$$('#screen-options button').forEach(x=>{x.style.borderColor='';x.style.background='transparent'});b.style.borderColor='var(--aqua)';b.style.background='#304653';$('#screen-result').textContent=screenAdvice[i];});
+$$('.expand').forEach(b=>b.onclick=()=>{b.classList.toggle('open');b.querySelector('.arrow').textContent=b.classList.contains('open')?'−':'＋';});
+const checks=$$('#daily-check input');function count(){let n=checks.filter(x=>x.checked).length;$('#check-count').textContent=n+' из 5';$('#check-bar').style.width=n*20+'%'}checks.forEach(x=>x.onchange=count);
+let duration=1200,left=1200,timer=null,running=false;
+function render(){$('#clock').textContent=String(Math.floor(left/60)).padStart(2,'0')+':'+String(left%60).padStart(2,'0');$('#timer-bar').style.width=((duration-left)/duration*100)+'%'}
+function stop(){clearInterval(timer);timer=null;running=false}
+$$('.duration').forEach(b=>b.onclick=()=>{stop();duration=Number(b.dataset.time)*60;left=duration;$('#timer-toggle').textContent='Начать';$('#timer-status').textContent='Готов начать?';render()});
+$('#timer-toggle').onclick=()=>{if(running){stop();$('#timer-toggle').textContent='Продолжить';$('#timer-status').textContent='Пауза';return}if(left<=0)left=duration;running=true;$('#timer-toggle').textContent='Пауза';$('#timer-status').textContent='Сосредоточься на одном задании.';timer=setInterval(()=>{left--;render();if(left<=0){stop();$('#timer-status').textContent='Время вышло! Сделай небольшой перерыв.';$('#timer-toggle').textContent='Начать заново'}},1000)};
+$('#timer-reset').onclick=()=>{stop();left=duration;render();$('#timer-status').textContent='Готов начать?';$('#timer-toggle').textContent='Начать'};render();
+const opts=$$('#mini-quiz button');opts.forEach((b,i)=>b.onclick=()=>{opts.forEach(x=>{x.style.borderColor='';x.style.background='transparent'});b.style.borderColor=i===1?'#79d3dd':'#e58c8c';b.style.background=i===1?'#245344':'#57343b';$('#quiz-feedback').textContent=i===1?'Верно! Лучше сначала завершить задание, а затем отдохнуть.':'Попробуй ещё раз. Во время учёбы лучше не переключаться на просмотр видео.'});
+</script>
+</body>
+</html>
